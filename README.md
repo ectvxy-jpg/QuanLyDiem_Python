@@ -18,3 +18,6 @@
 - Họ tên: Nguyen Thanh Tung
 - Mã SV: 2400288
 - Lớp: K4828 CNTT1
+
+## Ghi chú
+- Đã kiểm thử và xuất báo cáo thống kê thành công.
